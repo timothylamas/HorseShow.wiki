@@ -30,3 +30,5 @@ From Text:<br>
 >They can be. We may decide to pay 1 place in each D or as many as 15 in each D, depending on how many riders we have. And of course we'd assign a descending percentage as the places go down. <br><br>
 >The events are broken up into divisions (D's) based on what time they ran. So I wouldn't describe them as classes. If there was the same amount of youth than in another class the payouts could possibly be the same. <br><br>
 >You take all the entry fees and add them together. Use 75% of the total and add the added money. That's the entire payout for the class. Then you break it down into divisions (D's). 1D would get the biggest portion and 5D would get the least. The portion designated to 1D is broken down into each place. How many places we pay depends on how many riders we have. That would be the show producer's discretion. <br><br>
+>So I need a "Calculate Payout" screen where it asks for hoe many places will pay?<br><br>
+>Yea. And I'd like the option to change the percentages that each place is paid. The 5D spreadsheet is what I've been using but I think we're gonna tweak the percentages because there's a HUGE gap between 1st 1D and 2nd 1D. 
