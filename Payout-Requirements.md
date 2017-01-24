@@ -37,3 +37,5 @@ From Text:<br>
 >Where does the added money come from, and do the show producers always keep 25% or is that different for every show?<br><br>
 >It varies. Darrin likes to keep 30% but when we apply to be sanctioned by Better Barrel Races they requrie you pay out a minimum of 75%.<br><br>
 >Added money is either donated or in our case we have a $5 processing fee. If we have 100 riders and every rider pays $5, that adds up to $500. That's $5 on top of the entry fee. So if I rode Ricochet in the Open class, you'd pay a total of $40. <br><br>
+>That would be $40 per event right? So those entry fee totals are per event and per class?<br><br>
+>Correct.<br><br>
