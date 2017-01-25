@@ -3,7 +3,7 @@
 <table>
 <tr><td>Added Money: </td><td>Money added to the total of entry fees that is guaranteed to be paid out as an incentive to sign up for an event.</td></tr>
 <tr><td>Class: </td><td>Classification of the event (Open, Youth, Senior, etc).</td></tr>
-<tr><td>Entry Fee: </td><td>The fee paid by the rider to enter into an event.</td></tr>
+<tr><td>Entry Fee: </td><td>The fee paid by the rider to enter into an event and is part of the payout.</td></tr>
 <tr><td>Event: </td><td>The obstacle pattern being ridden (Barrels, Poles, Arena Run, etc).</td></tr>
 <tr><td>Horse: </td><td>The horse being ridden. A rider may not enter the same class and event on the same horse twice.</td></tr>
 <tr><td>Payout: </td><td>The winnings paid to the highest placing rider in a class of an event, in dollar amounts.</td></tr>
