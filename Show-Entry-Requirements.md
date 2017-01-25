@@ -1,5 +1,26 @@
 ## Show Entry Requirements
 
+<ol>
+<li>Functional Requirements</li>
+    <ol><li type="1">Enter Information</li>
+        <ol><li>User needs to track the following information about each show:</li>
+            <ol><li>Show Producer</li>
+                <li>Contact Name</li>
+                <li>Phone Number of contact</li>
+                <li>Date the show occurs</li>
+                <li>Location of the show</li>
+                <li>Additional notes about the show, if needed</li></ol>
+        </ol>
+        <li type="1">Events</li>
+        <ol><li>User needs to be able to enter events that will be run at the show.</li></ol>
+        <li type="1">Classes</li>
+        <ol><li>User needs to be able to define the classes of events that will be run at the show.<li>
+            <li>User needs to define the "additional money" that will be added to the payout for each event/class combo <i>(more information on this is needed)</i></li></ol>
+</ol>
+
+                
+
+<br><br>
 Notes: <br><br>
 
 From Text:<br>
