@@ -9,5 +9,6 @@
 <tr><td>Payout: </td><td>The winnings paid to the highest placing rider in a class of an event, in dollar amounts.</td></tr>
 <tr><td>Rider: </td><td>The person riding the horse. A rider may enter into multiple classes and multiple events.</td></tr>
 <tr><td>Show: </td><td>The total of all events and classes for the night. Each show has its own events, classes, entry fee structures, and payout structures.</td></tr>
+<tr><td>Show Producer: </td><td>The party responsible for setting up and running the horse show.</td></tr>
 <tr><td>Time: </td><td>The total time in seconds the rider and horse took to complete the event. <br>Accurate to 3 decimal places (ex: 17.123 seconds)</td></tr>
 </table>
