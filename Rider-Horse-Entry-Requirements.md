@@ -2,8 +2,10 @@
 
 <ol>
 <li>Functional Requirements</li>
-    <ol><li type="1">User needs to be able to enter the rider and horse as a set into a event and class of that event.</li>
-        <ol><li>The same rider and horse combo cannot enter into the same event and class more than once</li>
+    <ol><li type="1">Enter Information</li>
+        <ol><li>User needs to be able to enter the rider and horse as a set into a event and class of that event.</li>
+            <li>Events and Classes available to select are determined by each show.
+            <li>The same rider and horse combo cannot enter into the same event and class more than once</li>
             <li>The rider may enter into the event and class more than once on a different horse.</li>
             <li>The event and class are both required for entry.</li></ol>
         <li type="1">Entry Fees</li>
