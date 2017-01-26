@@ -12,6 +12,7 @@
         <ol><li>The Entry Fees are determined by the Event and Class the rider signs up for. <i>(more information on this is needed)</i></li></ol>
         <li type="1">Run Order</li>
         <ol><li>Run order must be randomized from the list of entries.</li>
+            <li>Entries cannot be randomized more than once.</li>
             <li>Although a rider may enter the same event and class on a different horse, the rider cannot ride within 15 runs of their previous run. This rule also applies to entries added after the event has started.</li>
             <li>New entries may be added after the run order has been randomized. The new entries will need to be randomized as well, but the original run order cannot be changed.</li></ol>
         <li type="1">Times</li>
