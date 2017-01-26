@@ -30,3 +30,7 @@ From Text:<br>
 >Right. Which I need to be able to change the amount for different shows but it would be nice to noly have to put ti in once. Or just input a horse and rider and check mark a box or two. Like a box for youth and open and senior etc.<br><br>
 >So for the Show entry page I can have you specify the fees. Do you need to specify more classes too, besides Open, Youth, and Senior?<br><br>
 >Yea.
+
+<br><br>
+From Email:<br>
+>Yes entry fees are per class per division.
