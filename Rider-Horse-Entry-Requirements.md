@@ -14,7 +14,7 @@
         <li type="1">Run Order</li>
         <ol><li>Run order must be randomized from the list of entries.</li>
             <li>Entries cannot be randomized more than once.</li>
-            <li>The user needs to be able to remove a run if it has not been randomized.</li>
+            <li>The user needs to be able to remove a run if it has not yet been randomized.</li>
             <li>Although a rider may enter the same event and class on a different horse, the rider cannot ride within 15 runs of their previous run. This rule also applies to entries added after the event has started.</li>
             <li>If a rider enters after the event has started and the new entries are randomized, if there is not enough entries for the rider to be more than 15 runs away from their previous run they should be placed at the bottom of the run list.</li>
             <li>New entries may be added after the run order has been randomized. The new entries will need to be randomized as well, but the original run order cannot be changed.</li>
