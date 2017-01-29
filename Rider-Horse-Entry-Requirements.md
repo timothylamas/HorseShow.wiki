@@ -20,7 +20,7 @@
             <li>New entries may be added after the run order has been randomized. The new entries will need to be randomized as well, but the original run order cannot be changed.</li>
             <li>The user needs to be able to swap run order positions between two entries at any time.</li>
             <li>The horse for an entry in the run order can be edited at any time.</li>
-            <li>Entries with rollover times in any given class should appear at the top of the run order and be considered randomized by default.</li>
+            <li>Entries with rollover times in any given class should appear at the top of the run order for that class and be considered randomized by default.</li>
         </ol>
         <li type="1">Times</li>
         <ol><li>The user must be able to enter times while the event is being run. </li>
