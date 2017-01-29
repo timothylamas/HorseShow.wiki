@@ -10,7 +10,7 @@
             <li>The event and class are both required for entry.</li>
         </ol>
         <li type="1">Entry Fees</li>
-        <ol><li>The Entry Fees are determined by the Event and Class the rider signs up for. <i>(more information on this is needed)</i></li></ol>
+        <ol><li>The Entry Fees are determined by the Event and Class the rider signs up for. See requirement in Show Entry for more details.</i></li></ol>
         <li type="1">Run Order</li>
         <ol><li>Run order must be randomized from the list of entries.</li>
             <li>Entries cannot be randomized more than once.</li>
@@ -25,7 +25,7 @@
         <li type="1">Times</li>
         <ol><li>The user must be able to enter times while the event is being run. </li>
             <li>Times are always recorded in seconds and accurate to 3 decimal places. (ex: 16.123 seconds)</li>
-            <li>The user must be able to sort the entry list by times ascending or descending.</li>
+            <li>The user must be able to sort the entry list by times ascending or descending. <i>(move to Payout screen?)</i></li>
             <li>Time cannot be a required field at the time of entry.</li>
             <li>If the entry has been randomized and the rider decides not to run the time is recorded as a "scratch". The entry fee is NOT refunded and still counts toward the payout.</li>
             <li>If a rider is entered into the same event in more than one class the time recorded for that entry applies to all classes even if the class has not run yet. Example: A horse/rider combo is signed up for Open Barrels and Youth Barrels. When a time is recorded for Open Barrels the time is also recorded for Youth Barrels (this is a rollover).</li>
