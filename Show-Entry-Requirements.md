@@ -21,7 +21,7 @@
             <ol><li>User needs to be able to define the classes of events that will be run at the show.</li>
             <li>User needs to define the "additional money" that will be added to the payout for each event/class combo <i>(more information on this is needed)</i></li></ol>
      <li type="1">Entry Fees</li>
-            <ol><li>Entry fees are determined by class and division <i>(more information on this is needed)</i></li></ol>
+            <ol><li>Entry fees are determined by event and class. For example, the cost of Open Barrels is different than Youth Barrels, and Open Poles is different than Youth Poles and Open Barrels.</li></ol>
 </ol>
 
                 
