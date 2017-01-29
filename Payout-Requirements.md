@@ -1,7 +1,18 @@
 ## Payout Requirements
 
 Notes: <br><br>
+Need to be able to see the projected results at any time during the run.
+<br><br>
+Total Payout = ((# of riders x Entry Fee) + Additional Money) / % to pay out <br>
+Example: 100 riders x $35 entry fee = $3500 <br>
+$3500 + $500 additional money = $4000 <br>
+$4000 / 75% to pay = $3000 total jackpot <br>
 
+<br><br>
+Need to be able to input how many places will pay out before calculating results.
+
+
+<br><br>
 From Email:<br>
 
 > The Payouts.....
