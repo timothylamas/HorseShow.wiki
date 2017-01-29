@@ -7,7 +7,7 @@
 <tr><td>Entry Fee: </td><td>The fee paid by the rider to enter into an event and is part of the payout.</td></tr>
 <tr><td>Event: </td><td>The obstacle pattern being ridden (Barrels, Poles, Arena Run, etc).</td></tr>
 <tr><td>Horse: </td><td>The horse being ridden. A rider may not enter the same class and event on the same horse twice.</td></tr>
-<tr><td>Payout: </td><td>The winnings paid to the highest placing rider in a class of an event, in dollar amounts.</td></tr>
+<tr><td>Payout: </td><td>The winnings paid to the highest placing riders in a class of an event, in dollar amounts.</td></tr>
 <tr><td>Rider: </td><td>The person riding the horse. A rider may enter into multiple classes and multiple events.</td></tr>
 <tr><td>Rollover Time: </td><td>The time that is carried over from one class to another in a single run.</td></tr>
 <tr><td>Run Order: </td><td>The order in which riders will run the event. May also be called a Draw.</td></tr>
